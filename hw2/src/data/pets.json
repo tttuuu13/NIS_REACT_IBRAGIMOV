@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Пес",
+    "species": "Пес",
+    "mood": "happy",
+    "energy": 85,
+    "level": 5,
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/4/47/American_Eskimo_Dog.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Рекс",
+    "species": "Пес",
+    "mood": "neutral",
+    "energy": 60,
+    "level": 3,
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/4/45/Natedog.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Мяу-мяу",
+    "species": "Кот",
+    "mood": "happy",
+    "energy": 95,
+    "level": 7,
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/500px-Cat_November_2010-1a.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Флиппер",
+    "species": "Дельфин",
+    "mood": "sad",
+    "energy": 15,
+    "level": 2,
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dolphin_Encounter-9563.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Спарк",
+    "species": "Пес",
+    "mood": "happy",
+    "energy": 100,
+    "level": 10,
+    "avatar": "https://miro.medium.com/v2/resize:fit:1400/format:webp/1*rIkmavUeqyRySwlQdA9kKg.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "Пушок",
+    "species": "Кот",
+    "mood": "neutral",
+    "energy": 50,
+    "level": 4,
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Katzepasstauf_%282009_photo%3B_cropped_2022%29_%28cropped%29.jpg"
+  }
+]
