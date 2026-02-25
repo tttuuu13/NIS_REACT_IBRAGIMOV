@@ -1,0 +1,88 @@
+{
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Произошла ошибка",
+    "noData": "Данные отсутствуют",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "logout": "Выйти",
+    "search": "Поиск",
+    "back": "Назад"
+  },
+  "auth": {
+    "login": "Вход",
+    "register": "Регистрация",
+    "username": "Имя пользователя",
+    "password": "Пароль",
+    "loginButton": "Войти",
+    "registerButton": "Создать аккаунт",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "invalidCredentials": "Неверный логин или пароль",
+    "loginError": "Ошибка входа. Попробуйте снова.",
+    "usernamePlaceholder": "Введите имя пользователя",
+    "passwordPlaceholder": "Введите пароль",
+    "usernameRequired": "Имя пользователя обязательно",
+    "passwordRequired": "Пароль обязателен",
+    "registerNote": "Регистрация недоступна в демо-режиме. Используйте существующие учётные данные DummyJSON.",
+    "demoHint": "Демо: username=emilys, password=emilyspass"
+  },
+  "nav": {
+    "dashboard": "Дашборд",
+    "products": "Продукты",
+    "profile": "Профиль",
+    "settings": "Настройки",
+    "logout": "Выйти"
+  },
+  "dashboard": {
+    "title": "Дашборд",
+    "welcome": "С возвращением",
+    "totalProducts": "Всего продуктов",
+    "categories": "Категории",
+    "overview": "Обзор"
+  },
+  "products": {
+    "title": "Продукты",
+    "search": "Поиск продуктов...",
+    "noProducts": "Продукты не найдены",
+    "price": "Цена",
+    "rating": "Рейтинг",
+    "category": "Категория",
+    "stock": "На складе",
+    "brand": "Бренд",
+    "description": "Описание",
+    "viewDetails": "Подробнее",
+    "backToList": "Назад к продуктам",
+    "loadError": "Ошибка загрузки продуктов",
+    "page": "Страница",
+    "of": "из",
+    "previous": "Назад",
+    "next": "Вперёд",
+    "discount": "Скидка"
+  },
+  "profile": {
+    "title": "Профиль",
+    "name": "Полное имя",
+    "email": "Email",
+    "username": "Имя пользователя",
+    "logoutConfirm": "Вы уверены, что хотите выйти?"
+  },
+  "settings": {
+    "title": "Настройки",
+    "language": "Язык",
+    "theme": "Тема",
+    "pageSize": "Продуктов на странице",
+    "light": "Светлая",
+    "dark": "Тёмная",
+    "english": "Английский",
+    "russian": "Русский",
+    "saved": "Настройки сохранены"
+  },
+  "errors": {
+    "notFound": "Страница не найдена",
+    "notFoundMessage": "Запрашиваемая страница не существует.",
+    "goHome": "На дашборд",
+    "networkError": "Ошибка сети. Проверьте подключение.",
+    "unauthorized": "Вы не авторизованы. Пожалуйста, войдите."
+  }
+}
