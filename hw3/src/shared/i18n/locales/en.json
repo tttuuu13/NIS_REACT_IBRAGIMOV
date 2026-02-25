@@ -1,0 +1,88 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "noData": "No data available",
+    "save": "Save",
+    "cancel": "Cancel",
+    "logout": "Logout",
+    "search": "Search",
+    "back": "Back"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "username": "Username",
+    "password": "Password",
+    "loginButton": "Sign In",
+    "registerButton": "Create Account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "invalidCredentials": "Invalid username or password",
+    "loginError": "Login failed. Please try again.",
+    "usernamePlaceholder": "Enter username",
+    "passwordPlaceholder": "Enter password",
+    "usernameRequired": "Username is required",
+    "passwordRequired": "Password is required",
+    "registerNote": "Registration is not available in demo mode. Use existing DummyJSON credentials.",
+    "demoHint": "Demo: username=emilys, password=emilyspass"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "totalProducts": "Total Products",
+    "categories": "Categories",
+    "overview": "Overview"
+  },
+  "products": {
+    "title": "Products",
+    "search": "Search products...",
+    "noProducts": "No products found",
+    "price": "Price",
+    "rating": "Rating",
+    "category": "Category",
+    "stock": "Stock",
+    "brand": "Brand",
+    "description": "Description",
+    "viewDetails": "View Details",
+    "backToList": "Back to Products",
+    "loadError": "Failed to load products",
+    "page": "Page",
+    "of": "of",
+    "previous": "Previous",
+    "next": "Next",
+    "discount": "Discount"
+  },
+  "profile": {
+    "title": "Profile",
+    "name": "Full Name",
+    "email": "Email",
+    "username": "Username",
+    "logoutConfirm": "Are you sure you want to logout?"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "pageSize": "Products per page",
+    "light": "Light",
+    "dark": "Dark",
+    "english": "English",
+    "russian": "Russian",
+    "saved": "Settings saved"
+  },
+  "errors": {
+    "notFound": "Page Not Found",
+    "notFoundMessage": "The page you are looking for does not exist.",
+    "goHome": "Go to Dashboard",
+    "networkError": "Network error. Please check your connection.",
+    "unauthorized": "You are not authorized. Please login."
+  }
+}
